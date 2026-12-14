@@ -54,3 +54,4 @@ Project/Sources/Methods/Method[0123456789]*.4dm
 Project/Sources/dependencies.json
 php.ini
 Components
+buildApp.xml

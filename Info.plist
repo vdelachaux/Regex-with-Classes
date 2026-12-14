@@ -3,18 +3,18 @@
 <plist version="1.0">
   <dict>
     <key>NSHumanReadableCopyright</key>
-    <string>©vdl 2007-2026</string>
+    <string>©2026</string>
     <key>CFBundleVersion</key>
-    <string>30</string>
+    <string>31</string>
     <key>CFBundleDisplayName</key>
     <string>Regex with classes</string>
     <key>CFBundleShortVersionString</key>
-    <string>21.1</string>
+    <string>21.2</string>
     <key>CFBundleGetInfoString</key>
-    <string>21.1</string>
+    <string>21.2</string>
     <key>CFBundleLongVersionString</key>
-    <string>21.1 (29)</string>
+    <string>21.2 (30)</string>
     <key>CFBundleName</key>
-    <string>Regex-with-Classes</string>
+    <string>Regex with Classes</string>
   </dict>
 </plist>

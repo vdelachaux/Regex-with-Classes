@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/InfoPlist.strings</key>
 		<data>
-		WOVmDaQx0/cX8MLYGuONmUsYV5E=
+		iHrej+lt5m21QTEnbZQFFfTiUEs=
 		</data>
 		<key>Resources/en.lproj/syntaxEN.json</key>
 		<dict>
@@ -30,6 +30,10 @@
 	<dict>
 		<key>Documentation/Classes/regex.md</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			oeDgiqV30AXiy0xOrfAP/mHk3cw=
+			</data>
 			<key>hash2</key>
 			<data>
 			1bZ1DiSoYD3ucNQ/cIiyet/6UsOPj7SudPUA4MA2xVU=
@@ -37,29 +41,41 @@
 		</dict>
 		<key>Libraries/lib4d-arm64.dylib</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			6qsV34EBWwFZoy0IbrICkvAVeQs=
+			</data>
 			<key>hash2</key>
 			<data>
-			0KCaHtVdYRTKg55kQY9a2OW3+R/aPP3sj2knhoHDeqE=
+			uKJ9V1v7f/reMSzH73GPSk5mycozqhoh3/he1lkSCWg=
 			</data>
 		</dict>
-		<key>Regex-with-Classes.4DZ</key>
+		<key>Regex with Classes.4DZ</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			F0luFhLa8ijupFDfdXMSVSS2qMY=
+			wo3hzzOp2I7XXKYQLZFwEkRPGrw=
 			</data>
 			<key>requirement</key>
-			<string>identifier "Regex-with-Classes.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
+			<string>identifier "Regex with Classes.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
 		</dict>
 		<key>Resources/InfoPlist.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			iHrej+lt5m21QTEnbZQFFfTiUEs=
+			</data>
 			<key>hash2</key>
 			<data>
-			VbWFZz6jYeI43uhDGbcWlq/yCmjG/ESuVqKoNRKkfQQ=
+			9HTcByeFr1A1iV7Sqgjp2fEXJQynAQSW0cGh60tKSk4=
 			</data>
 		</dict>
 		<key>Resources/en.lproj/syntaxEN.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			HWTNx3RkWb/rYKNqFS557ozp5Jc=
+			</data>
 			<key>hash2</key>
 			<data>
 			DAhw/T4UROswpz/Wq8F6BxaZZxpJdR5qxf07XrbgOUM=
@@ -69,6 +85,10 @@
 		</dict>
 		<key>Resources/logo.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0mDj/8OzlJilBTy3WBuc+nUIdlw=
+			</data>
 			<key>hash2</key>
 			<data>
 			Sc3tvgImF9CHEVPbM9e6w36zOVcNJ0BXAdWgHtH9Ogc=
@@ -76,6 +96,10 @@
 		</dict>
 		<key>Resources/regex.xml</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/HbXj6qN2NcDrqr0xCrN5VR3sDY=
+			</data>
 			<key>hash2</key>
 			<data>
 			GkhAsEnL9l/TgqqhtMLX2dnDE009KFjebMuhDTGcTS8=

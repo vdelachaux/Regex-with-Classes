@@ -1,11 +1,6 @@
 //%attributes = {}
-var $pattern; $target : Text
-var $result : Collection
-var $rgx : cs:C1710.regex
-
-
 // Mark:-Options
-$rgx:=cs:C1710.regex.new("Hello world, the world is wonderful but the world is in danger"; "WORLD")
+var $rgx:=cs:C1710.regex.new("Hello world, the world is wonderful but the world is in danger"; "WORLD")
 ASSERT:C1129($rgx.match())
 
 $rgx.caseSensitve:=True:C214
@@ -193,7 +188,7 @@ ASSERT:C1129($rgx.lastError.method="regex.match")
 ASSERT:C1129($rgx.lastError.desc=("U_REGEX_MISMATCHED_PAREN"))
 
 // MARK:- .LookingAt()
-$target:="Hello world!"
+var $target:="Hello world!"
 $rgx:=cs:C1710.regex.new($target; "Hello")
 ASSERT:C1129($rgx.LookingAt())
 
@@ -219,7 +214,7 @@ ASSERT:C1129(Not:C34($rgx.isMatch("Hello world"; "^world")))
 
 // MARK:- .split()
 $rgx:=cs:C1710.regex.new("a,b,c"; ",")
-$result:=$rgx.split()
+var $result:=$rgx.split()
 ASSERT:C1129($result.equal(["a"; "b"; "c"]))
 
 $result:=$rgx.split(2)
@@ -322,7 +317,7 @@ $target:="[This pattern will look for a string of numbers separated by commas an
 +"the final comma with \"and\". It will also trim excess spaces around the final "\
 +"comma and after the final number.]\r\r1, 2, 3, 4, 5\r1, 2 , 3\r1, 2, 3, 4 , 5 "\
 +"\n1,2"
-$pattern:="(?mi-s)\\x20*,\\x20*(\\d+)\\x20*$"
+var $pattern:="(?mi-s)\\x20*,\\x20*(\\d+)\\x20*$"
 
 $rgx:=cs:C1710.regex.new($target; $pattern)
 ASSERT:C1129($rgx.substitute(" and \\1")=("[This pattern will look for a string of numbers separated by commas and replace "\
